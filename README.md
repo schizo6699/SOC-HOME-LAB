@@ -2,14 +2,14 @@
 
 ## 📌 Project Overview
 
-This project documents my hands-on journey of building a Security Operations Center (SOC) home lab using free and open-source cybersecurity tools.
+This project documents my hands-on journey of building a Security Operations Center (SOC) home lab using free and open-source cybersecurity tools (Windows,Ubuntu,wazuh ,virtualbox).
 
 The main objective is to understand how SOC analysts monitor endpoints, collect security logs, detect suspicious activities, investigate alerts, and respond to security incidents.
 
 
 ## 🎯 Project Objectives
 
-- Build a virtual cybersecurity lab using VirtualBox.
+- Built a virtual cybersecurity lab using VirtualBox.
 - Deploy Wazuh SIEM.
 - Connect Windows and Linux endpoints.
 - Collect and monitor security events.
@@ -21,28 +21,28 @@ The main objective is to understand how SOC analysts monitor endpoints, collect 
 
 ## 🏗️ Lab Environment
 
-| Component | Configuration |
-|------------------------------|
-| Host OS - Windows 10 |
-| Virtualization - Oracle VirtualBox |
-| RAM - 16 GB |
-| Processor - AMD Ryzen |
-| Storage - SSD |
-| SIEM - Wazuh |
-| SIEM Manager - Ubuntu Linux |
-| Endpoint 1 - Windows 11 |
-| Endpoint 2 - Windows 10 |
+ Component & Configuration 
+
+- Host OS - Windows 10 
+- Virtualization - Oracle VirtualBox 
+- RAM - 16 GB 
+- Processor - AMD Ryzen 
+- Storage - SSD 
+- SIEM - Wazuh 
+- SIEM Manager - Ubuntu Linux 
+- Endpoint 1 - Windows 11
+- Endpoint 2 - Windows 10 
 
 ## 🛠️ Tools & Technologies
 
-| Tool | Purpose |
-|-------------------------------------|
-| Wazuh - SIEM and security monitoring |
-| VirtualBox - Virtual machine management |
-| Ubuntu Linux - SIEM server and Linux endpoint |
-| Windows 10 - Endpoint monitoring |
-| Windows Event Viewer - Windows log analysis |
-| Linux Terminal - Linux system investigation |
+ Tool & Purpose 
+
+- Wazuh - SIEM and security monitoring 
+- VirtualBox - Virtual machine management 
+- Ubuntu Linux - SIEM server and Linux endpoint 
+- Windows 10 - Endpoint monitoring 
+- Windows Event Viewer - Windows log analysis 
+- Linux Terminal - Linux system investigation 
 
 
 ## 📚 Practical Labs
