@@ -40,11 +40,12 @@ the application was working correctly.
 
 ### VirtualBox Download
 
-![VirtualBox Installation](Screenshot%202026-12-01%20214625.png)
+![VirtualBox download](Screenshot%202026-12-01%20214625.png)
 
 ### VirtualBox Installed
 
-![VirtualBox Installation](Screenshot 2026-12-01 214653.png)
+![VirtualBox installation](Screenshot%202026-12-01%20214653.png)
+This screenshot is taken after the creation of VM.
 
 
 ## 7. Result
