@@ -44,6 +44,7 @@ the application was working correctly.
 
 ### VirtualBox Installed
 
+![VirtualBox Installation](Screenshot 2026-12-01 214653.png)
 
 
 ## 7. Result
