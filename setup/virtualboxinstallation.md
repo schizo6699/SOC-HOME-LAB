@@ -40,7 +40,7 @@ the application was working correctly.
 
 ### VirtualBox Download
 
-
+![virtualbox_download][Screenshot 2026-12-01 214625.png]
 
 ### VirtualBox Installed
 
