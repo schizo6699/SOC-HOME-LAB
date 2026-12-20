@@ -6,7 +6,7 @@ how security events travels from windows endpoint to Wazuh manager dashboard.
 
 
 
-#ARCHITECTURE VISUALIZATION
+# ARCHITECTURE VISUALIZATION
 
 
 
@@ -31,7 +31,7 @@ how security events travels from windows endpoint to Wazuh manager dashboard.
    How to read this diagram: The Wazuh Agent collects configured event data on the Windows endpoint and sends it to the Wazuh Manager. The manager analyses the data and the analyst reviews events and alerts in the Wazuh Dashboard.
 
          
-#PHYSICAL HOST COMPUTER
+# PHYSICAL HOST COMPUTER
 
 
 | Item | Current details |
@@ -44,7 +44,7 @@ how security events travels from windows endpoint to Wazuh manager dashboard.
 
 
 
-#MAIN LAB COMPONENTS
+# MAIN LAB COMPONENTS
 
 
 
@@ -65,7 +65,7 @@ Note: this Agent is installed on physical host computer.
 
 
 
-#TOOLS AND TECHNOLOGIES
+# TOOLS AND TECHNOLOGIES
 
 
 
@@ -81,7 +81,7 @@ Note: this Agent is installed on physical host computer.
 | Linux endpoint monitoring | Planned Linux log collection and investigation | Planned |
 
 
-#NETWORK DESIGN
+# NETWORK DESIGN
 
 
 The Wazuh Agent and Wazuh Manager need network connectivity so the agent can send data to the manager.
@@ -109,7 +109,7 @@ These are the  ports used in this standard Wazuh deployment.
 | 443 | TCP | Wazuh Dashboard web access in the standard installation |
 
 
-#LOG COLLECTION WORKFLOW
+# LOG COLLECTION WORKFLOW
 
 
 -A user or process performs an activity on the Windows endpoint.
@@ -136,7 +136,7 @@ These are the  ports used in this standard Wazuh deployment.
 
 
 
-#Planned improvements
+# Planned improvements
 
 
 - Monitor Linux authentication and system logs.
@@ -148,7 +148,7 @@ These are the  ports used in this standard Wazuh deployment.
 
  
 
-#Evidence and related documentation
+# Evidence and related documentation
 
 
 I will store screenshots in the repository's Screenshots/ folder and link them here when they are added.
