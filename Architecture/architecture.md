@@ -38,8 +38,8 @@ how security events travels from windows endpoint to Wazuh manager dashboard.
 |---|---|
 | Operating system | Windows 11 |
 | RAM | 16 GB |
-| Processor | AMD Ryzen 7 |
-| Storage | SSD |  
+| Processor | AMD Ryzen 7 7445HS |
+| Storage | 500GB SSD |  
 | Virtualization software | Oracle VirtualBox |
 
 
