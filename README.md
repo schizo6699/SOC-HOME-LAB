@@ -23,15 +23,15 @@ The main objective is to understand how SOC analysts monitor endpoints, collect 
 
  Component & Configuration 
 
-- Host OS - Windows 10 
+- Host OS - Windows 11 
 - Virtualization - Oracle VirtualBox 
 - RAM - 16 GB 
-- Processor - AMD Ryzen 
-- Storage - SSD 
+- Processor - AMD Ryzen7 7445HS 
+- Storage - 500GB SSD 
 - SIEM - Wazuh 
 - SIEM Manager - Ubuntu Linux 
 - Endpoint 1 - Windows 11
-- Endpoint 2 - Windows 10 
+
 
 ## 🛠️ Tools & Technologies
 
