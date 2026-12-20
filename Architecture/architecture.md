@@ -11,8 +11,8 @@ how security events travels from windows endpoint to Wazuh manager dashboard.
 
 
                    PHYSICAL COMPUTER
-                  Windows 10 (Host OS)
-                  16 GB RAM | AMD Ryzen
+                  Windows 11 (Host OS)
+                  16 GB RAM | AMD Ryzen7 7445HS
                            |
                     Oracle VirtualBox
                            |
