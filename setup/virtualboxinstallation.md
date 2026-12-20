@@ -11,9 +11,9 @@ I used VirtualBox to build my SOC home lab.
 
 ## 2. Requirements
 
-- Windows 10 Host Machine
+- Windows 11 Host Machine
 - 16 GB RAM
-- SSD Storage
+- 500 GB SSD Storage
 - Internet Connection
 
 ## 3. Download
