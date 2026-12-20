@@ -40,7 +40,7 @@ The main objective is to understand how SOC analysts monitor endpoints, collect 
 - Wazuh - SIEM and security monitoring 
 - VirtualBox - Virtual machine management 
 - Ubuntu Linux - SIEM server and Linux endpoint 
-- Windows 10 - Endpoint monitoring 
+- Windows 11 - Endpoint monitoring 
 - Windows Event Viewer - Windows log analysis 
 - Linux Terminal - Linux system investigation 
 
