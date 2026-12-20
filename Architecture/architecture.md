@@ -1,7 +1,7 @@
 # ARCHITECTURE OF HOME LAB 
 
 
-this document explains how i setup this lab and How components are arranged and
+This document explains how i setup this lab and How components are arranged and
 how security events travels from windows endpoint to Wazuh manager dashboard.
 
 
