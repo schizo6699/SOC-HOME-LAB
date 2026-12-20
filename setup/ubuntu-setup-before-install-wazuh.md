@@ -4,27 +4,31 @@
 
 first I have opened the terminal and run:
 
-sudo apt update
-sudo apt upgrade -y
+- sudo apt update
+
+- sudo apt upgrade -y
 
 ## check ubuntu version
 
-#command: 
+# command: 
 
-lsb_release -a
+- lsb_release -a
 
-this checks the ubuntu version 
+-----This checks the ubuntu version------
+
 why i checked the ubuntu version ? 
 
 Ans: becuase only 2 or 3 versions of software compatible with the wazuh manager index and dashboard.
 
 ## check ip address
 
-ip addr
+- Command : ip addr/ifconfig/ip address
 
 ## check internet Connectivity
 
-ping -c 4 google.com
+-Command : ping -c 4 google.com 
+
+It's checks the network connectivity by sending four raw packets to google's ip and get them back. that's mean our internet is working properly.
 
 
 ## next step
