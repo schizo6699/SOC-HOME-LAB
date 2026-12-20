@@ -112,14 +112,14 @@ These are the  ports used in this standard Wazuh deployment.
 # LOG COLLECTION WORKFLOW
 
 
--A user or process performs an activity on the Windows endpoint.
--Windows records relevant activity in its event logs.
--The Wazuh Agent collects the configured event data.
--The agent sends the data across the network to the Wazuh Manager.
--Wazuh analyses the received data using its decoders and rules.
--When an event matches a detection rule, Wazuh can create an alert.
--I open the Wazuh Dashboard to review the event or alert and investigate it.
--I document the evidence, findings, and conclusion in the relevant lab or investigation file.
+- A user or process performs an activity on the Windows endpoint.
+- Windows records relevant activity in its event logs.
+- The Wazuh Agent collects the configured event data.
+- The agent sends the data across the network to the Wazuh Manager.
+- Wazuh analyses the received data using its decoders and rules.
+- When an event matches a detection rule, Wazuh can create an alert.
+- I open the Wazuh Dashboard to review the event or alert and investigate it.
+- I document the evidence, findings, and conclusion in the relevant lab or investigation file.
 
 
 
